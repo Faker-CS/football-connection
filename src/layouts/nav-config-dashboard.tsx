@@ -54,7 +54,7 @@ export const navData: NavSectionProps['data'] = [
         path: paths.dashboard.root,
         icon: ICONS.dashboard,
       },
-      { title: 'Profil', path: paths.dashboard.group.five, icon: ICONS.user },
+      { title: 'Profil', path: paths.dashboard.user.root, icon: ICONS.user },
       { title: 'Mes opportunités', path: paths.dashboard.two, icon: ICONS.job },
       { title: 'Messages', path: paths.dashboard.three, icon: ICONS.chat },
     ],

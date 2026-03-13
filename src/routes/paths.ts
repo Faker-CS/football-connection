@@ -45,6 +45,18 @@ export const paths = {
     root: ROOTS.DASHBOARD,
     two: `${ROOTS.DASHBOARD}/two`,
     three: `${ROOTS.DASHBOARD}/three`,
+    user: {
+      root: `${ROOTS.DASHBOARD}/user`,
+      account: `${ROOTS.DASHBOARD}/user/account`,
+      billing: `${ROOTS.DASHBOARD}/user/account/billing`,
+      changePassword: `${ROOTS.DASHBOARD}/user/account/change-password`,
+      notifications: `${ROOTS.DASHBOARD}/user/account/notifications`,
+      socials: `${ROOTS.DASHBOARD}/user/account/socials`,
+      cards: `${ROOTS.DASHBOARD}/user/cards`,
+      list: `${ROOTS.DASHBOARD}/user/list`,
+      new: `${ROOTS.DASHBOARD}/user/new`,
+      edit: (id: string) => `${ROOTS.DASHBOARD}/user/${id}/edit`,
+    },
     group: {
       root: `${ROOTS.DASHBOARD}/group`,
       five: `${ROOTS.DASHBOARD}/group/five`,
